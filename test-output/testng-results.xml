@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="2" passed="2" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-05-19T17:59:30 IST" name="Default suite" finished-at="2026-05-19T17:59:30 IST" duration-ms="143">
+    <groups>
+      <group name="functional">
+        <method signature="PaymentTest.paymentInRupees()[pri:1, instance:day44TestNG.PaymentTest@dbf57b3]" name="paymentInRupees" class="day44TestNG.PaymentTest"/>
+        <method signature="PaymentTest.paymentInDollers()[pri:2, instance:day44TestNG.PaymentTest@dbf57b3]" name="paymentInDollers" class="day44TestNG.PaymentTest"/>
+      </group> <!-- functional -->
+      <group name="regression">
+        <method signature="PaymentTest.paymentInRupees()[pri:1, instance:day44TestNG.PaymentTest@dbf57b3]" name="paymentInRupees" class="day44TestNG.PaymentTest"/>
+        <method signature="PaymentTest.paymentInDollers()[pri:2, instance:day44TestNG.PaymentTest@dbf57b3]" name="paymentInDollers" class="day44TestNG.PaymentTest"/>
+      </group> <!-- regression -->
+      <group name="sanity">
+        <method signature="PaymentTest.paymentInRupees()[pri:1, instance:day44TestNG.PaymentTest@dbf57b3]" name="paymentInRupees" class="day44TestNG.PaymentTest"/>
+        <method signature="PaymentTest.paymentInDollers()[pri:2, instance:day44TestNG.PaymentTest@dbf57b3]" name="paymentInDollers" class="day44TestNG.PaymentTest"/>
+      </group> <!-- sanity -->
+    </groups>
+    <test started-at="2026-05-19T17:59:30 IST" name="Default test" finished-at="2026-05-19T17:59:30 IST" duration-ms="143">
+      <class name="day44TestNG.PaymentTest">
+        <test-method signature="paymentInRupees()[pri:1, instance:day44TestNG.PaymentTest@dbf57b3]" started-at="2026-05-19T17:59:30 IST" name="paymentInRupees" finished-at="2026-05-19T17:59:30 IST" duration-ms="24" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- paymentInRupees -->
+        <test-method signature="paymentInDollers()[pri:2, instance:day44TestNG.PaymentTest@dbf57b3]" started-at="2026-05-19T17:59:30 IST" name="paymentInDollers" finished-at="2026-05-19T17:59:30 IST" duration-ms="3" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- paymentInDollers -->
+      </class> <!-- day44TestNG.PaymentTest -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>

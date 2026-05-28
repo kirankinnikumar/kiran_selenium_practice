@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+
+<!-- notes :
+	
+	
+	
+-->
+
+<suite name="groupingSuite">
+  <test thread-count="5" name="groupingTests">
+    
+    <!--to do grouping need to add below tags-->
+    
+    <groups>
+    	<run>
+    		<include name="sanity"></include>
+    		<exclude name="regression"></exclude>
+    	</run>
+    </groups>
+    
+    <classes>
+      <class name="day44TestNG.loginTest"/>
+      <class name="day44TestNG.signUpTest"/>
+      <class name="day44TestNG.PaymentTest"/>
+    </classes>
+  
+  </test> <!-- allAnotationTestxml -->
+</suite> <!-- Suite -->
